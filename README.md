@@ -2,7 +2,7 @@
 Supply Chain &amp; Inventory Bottleneck Analysis
 
 # Supply Chain & Inventory Bottleneck Analysis
-![Supply Chain Executive Dashboard]((Dashboard) Supply Chain & Inventory Bottleneck Analysis.png)
+(Dashboard) Supply Chain & Inventory Bottleneck Analysis.png
 
 ## 1. Business Problem
 A multi-category retail supply chain generating **$577.6K across 100 SKUs** is experiencing operational bottlenecks—losing potential sales on fast-moving products with critically low stock while tying up capital in slower-moving inventory and higher-cost shipping carriers. Leadership needed an end-to-end audit to pinpoint **stockout risks, supplier lead-time delays, quality defects, and carrier inefficiencies**.
